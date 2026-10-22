@@ -1,8 +1,13 @@
 # 👋 Hi, I'm Mehedi
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=900&color=4A90E2&center=true&vCenter=true&width=950&lines=Web+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications+%F0%9F%8C%90;Frontend+%7C+Backend+%7C+APIs;Exploring+AI+%F0%9F%A4%96;Future+Cybersecurity+Engineer+%F0%9F%94%90;Interested+in+IoT+%F0%9F%93%A1;Learn+%E2%86%92+Build+%E2%86%92+Improve" alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=2500&pause=900&color=4A90E2&center=true&vCenter=true&width=950&height=60&lines=Web+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications+%F0%9F%8C%90;Frontend+%7C+Backend+%7C+APIs;Exploring+AI+%F0%9F%A4%96;Future+Cybersecurity+Engineer+%F0%9F%94%90;Interested+in+IoT+%F0%9F%93%A1;Learn+%E2%86%92+Build+%E2%86%92+Improve"
+    alt="Typing SVG"
+  />
 </p>
+
 
 <p align="center">
   <a href="https://github.com/naimulislammehedi">
